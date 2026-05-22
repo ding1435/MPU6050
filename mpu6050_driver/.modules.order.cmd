@@ -1,0 +1,1 @@
+cmd_/home/ding/project/MPU6050/mpu6050_driver/modules.order := {   echo /home/ding/project/MPU6050/mpu6050_driver/mpu6050.ko; :; } | awk '!x[$$0]++' - > /home/ding/project/MPU6050/mpu6050_driver/modules.order

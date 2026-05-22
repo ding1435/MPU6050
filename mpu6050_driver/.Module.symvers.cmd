@@ -1,0 +1,1 @@
+cmd_/home/ding/project/MPU6050/mpu6050_driver/Module.symvers := sed 's/\.ko$$/\.o/' /home/ding/project/MPU6050/mpu6050_driver/modules.order | scripts/mod/modpost     -o /home/ding/project/MPU6050/mpu6050_driver/Module.symvers -e -i Module.symvers   -T -

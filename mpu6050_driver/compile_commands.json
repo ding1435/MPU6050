@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/home/ding/class/86_gpioctrl05",
+    "command": "clang -x c --target=aarch64-linux-gnu -nostdinc -isystem /home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/prebuilts/gcc/linux-x86/aarch64/gcc-arm-10.3-2021.07-x86_64-aarch64-none-linux-gnu/bin/../lib/gcc/aarch64-none-linux-gnu/10.3.1/include -I/home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/kernel/arch/arm64/include -I/home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/kernel/arch/arm64/include/generated -I/home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/kernel/include -I/home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/kernel/arch/arm64/include/uapi -I/home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/kernel/arch/arm64/include/generated/uapi -I/home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/kernel/include/uapi -I/home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/kernel/include/generated/uapi -include /home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/kernel/include/linux/kconfig.h -include /home/ding/rk3568/rk356x-linux-20251212/rk356x-linux/kernel/include/linux/compiler_types.h -D__KERNEL__ -DMODULE -mlittle-endian -std=gnu89 -mgeneral-regs-only -O2 -c -o gpio_api.o gpio_api.c",
+    "file": "/home/ding/class/86_gpioctrl06/gpio_api.c"
+  }
+]
